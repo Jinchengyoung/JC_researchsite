@@ -1,0 +1,21 @@
+# Exclude raw research files not needed by the website
+Reference/
+Research/*.pptx
+Research/*.zip
+Research/~$*
+Research/dendrite GIF/
+Research/media/AM/image7.png
+Research/media/Data-driven/image43.png
+Research/media/Data-driven/image44.gif
+Research/media/Data-driven/image48.gif
+Research/media/Data-driven/media1.mp4
+Research/media/hdphoto1.wdp
+Research/media/hdphoto2.wdp
+Research/media/image*.jpeg
+Research/media/image*.png
+Research/media/image*.gif
+Research/media/image*.emf
+Research/media/image*.wmf
+
+# Temp files
+~$*
